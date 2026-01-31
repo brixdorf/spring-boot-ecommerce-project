@@ -31,7 +31,5 @@ build/
 
 src/main/java/com/fpstrends/ecommerce/dto/
 src/main/java/com/fpstrends/ecommerce/exception/
-src/main/java/com/fpstrends/ecommerce/model/
-src/main/java/com/fpstrends/ecommerce/repository/
 src/main/java/com/fpstrends/ecommerce/service/
 src/main/java/com/fpstrends/ecommerce/util/
