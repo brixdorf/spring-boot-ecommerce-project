@@ -29,7 +29,5 @@ build/
 .vscode/
 
 
-src/main/java/com/fpstrends/ecommerce/dto/
-src/main/java/com/fpstrends/ecommerce/exception/
 src/main/java/com/fpstrends/ecommerce/service/
 src/main/java/com/fpstrends/ecommerce/util/
